@@ -28,4 +28,11 @@ Development follows Human-led AI Engineering, Design by Contract, ATDD/TDD, inde
 
 ## License
 
-MIT (project source code). Third-party dependencies remain subject to their own licenses. The license file will be included in the foundation change.
+MIT (project source code). Third-party dependencies remain subject to their own licenses. See [LICENSE](LICENSE).
+
+## Project documentation
+
+- [Project manifest](MANIFEST.md)
+- [Engineering roadmap](docs/ROADMAP.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
