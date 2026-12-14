@@ -15,3 +15,12 @@ Referenzen (gelesener Stand 13.12.2026):
 - [Directory.Build.props](https://github.com/Snahdul/HaMi-Agentic-Engineering/blob/main/Directory.Build.props), Blob `dea0eae7c116c4c7764a784c4fcc7cb614c1fa00`
 - [global.json](https://github.com/Snahdul/HaMi-Agentic-Engineering/blob/main/global.json), Blob `f01b1c714b6bedc285383cbe19cff4844f18edd7`
 - [HaMi Knowledge – MANIFEST](https://github.com/Snahdul/HaMi-Knowledge/blob/main/MANIFEST.md), Blob `86ae2c3d0f990965ce9d1dd7455390cc409484dc`
+
+## Issue-System
+
+Die Roadmap definiert fachliche Entwicklungsziele (M0–M5); zusätzliche GitHub-Milestone-Objekte werden nicht geführt. Parent-Issues und abgegrenzte Teilaufträge mit expliziten Abhängigkeiten bilden die Arbeitsstruktur. Native Sub-Issues und Dependencies werden bei Bedarf verwendet, andernfalls werden die Beziehungen eindeutig im Issue dokumentiert. Die Engineering-Auftrags- und PR-Vorlagen werden unverändert aus HaMi Agentic Engineering übernommen.
+
+Die bestehende HaMi-Methodik für GitHub Projects und Statussteuerung wird wiederverwendet, sobald Ziel-Project und erforderliche Autorisierung verifiziert sind. Einbindung und Statusautomation werden nicht mit der fachlichen Abnahme gleichgesetzt. Keine neue privilegierte Automation oder Token-Berechtigung auf Vorrat.
+
+- [Engineering-Workflow](https://github.com/Snahdul/HaMi-AI-Engineering/blob/main/docs/methodology/workflow.md)
+- [Project-Statusautomatisierung](https://github.com/Snahdul/HaMi-AI-Engineering/blob/main/docs/methodology/project-status-automation.md)

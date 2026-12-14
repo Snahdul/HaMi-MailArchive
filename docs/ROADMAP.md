@@ -11,6 +11,8 @@ Kandidat zur Owner-Abnahme. Grundlage: [Manifest](../MANIFEST.md). Arbeitspakete
 | M4 – Production Readiness | Docker, HaMi-Integration, Monitoring, Backup Consistency, Disaster Recovery, produktive Bestandsarchivierung nach Freigabe | Isolierter Wiederherstellungsnachweis; Freigabegrenze für regulären Produktivbetrieb |
 | M5 – Mailbox Cleanup | Cleanup Eligibility, Löschfreigabe, Mailbox Cleanup, Cleanup Verification | Ausschließlich autorisierte, nachweisbar wiederherstellbare Nachrichten entfernen |
 
+M0–M5 sind fachliche Roadmap-Meilensteine, keine zusätzlichen GitHub-Milestone-Objekte. Die operative Steuerung erfolgt über das HaMi Issue-System.
+
 M5 ist optional und nachgelagert. Erstes fachliches Engineering-Issue nach M0: Message Identity V0.1.
 
 ## Relevante Patterns
