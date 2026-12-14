@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/HaMi.MailArchive/HaMi.MailArchive.csproj" />
+  <Project Path="tests/HaMi.MailArchive.Tests/HaMi.MailArchive.Tests.csproj" />
+</Solution>
