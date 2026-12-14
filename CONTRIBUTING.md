@@ -24,3 +24,7 @@ Die bestehende HaMi-Methodik für GitHub Projects und Statussteuerung wird wiede
 
 - [Engineering-Workflow](https://github.com/Snahdul/HaMi-AI-Engineering/blob/main/docs/methodology/workflow.md)
 - [Project-Statusautomatisierung](https://github.com/Snahdul/HaMi-AI-Engineering/blob/main/docs/methodology/project-status-automation.md)
+
+## Story-driven Engineering
+
+Fachlicher Nutzen wird als Story mit stabilen Anforderungskennungen und englischer Ubiquitous Language spezifiziert. Selektives DDD und Specification by Example (BDD/Gherkin) ergänzen Design by Contract, ATDD/TDD und Vertical Slices. Fachliche Begriffe werden bedarfsorientiert im [Glossar](docs/GLOSSARY.md) definiert. Gherkin-Szenarien besitzen stabile Akzeptanzkennungen; konkrete Verträge, unabhängige Testorakel, RED/GREEN und revisionsgebundene Nachweise werden in den zuständigen Issues verknüpft. Eine deklarative Spezifikation ist noch kein ausführbarer Test. Ein zusätzliches BDD-Framework wird nur nach konkretem Bedarf und Owner-Freigabe eingeführt. Teilaufträge werden erst bei Bedarf disponiert; der Story-Abschluss erfordert die übergreifende Akzeptanz am tatsächlichen Integrationsstand.
